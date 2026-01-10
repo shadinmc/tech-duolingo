@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/game")
+@RequestMapping("/user/game")
 public class GameController {
 
     private final QuestionRepository questionRepository;
