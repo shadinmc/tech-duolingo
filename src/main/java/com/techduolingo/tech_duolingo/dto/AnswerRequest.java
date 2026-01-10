@@ -4,8 +4,7 @@ public class AnswerRequest {
 
     private String userId;
     private String questionId;
-    private String selectedOption;
-
+    private String selectedAnswer;
     public String getUserId() {
         return userId;
     }
@@ -22,11 +21,12 @@ public class AnswerRequest {
         this.questionId = questionId;
     }
 
-    public String getSelectedOption() {
-        return selectedOption;
+
+    public void setSelectedAnswer(String selectedAnswer) {
+        this.selectedAnswer = selectedAnswer;
     }
 
-    public void setSelectedOption(String selectedOption) {
-        this.selectedOption = selectedOption;
+    public String getSelectedAnswer() {
+        return selectedAnswer;
     }
 }

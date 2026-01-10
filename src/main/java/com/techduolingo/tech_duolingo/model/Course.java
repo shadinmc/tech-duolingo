@@ -15,6 +15,8 @@ public class Course {
 
     private String courseName;
     private List<String> enrolledUsers;
+    private String description;
+
 
     public String getId() {
         return id;
@@ -39,5 +41,7 @@ public class Course {
     public void setEnrolledUsers(List<String> enrolledUsers) {
         this.enrolledUsers = enrolledUsers;
     }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
 }
 
